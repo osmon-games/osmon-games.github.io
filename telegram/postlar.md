@@ -63,19 +63,18 @@ Kerakli xabar o‘tib ketmasligi uchun bildirishnomani yoqib qo‘ying 🔔
 ![Quvnoq savatcha: tanishuv](savatcha-1.png)
 
 ```
-**Ushlang, tushyapti!** 🍎🍐🍇
+**Birinchi olma tushdi. Savat qayerda?** 🍎
 
-Yuqoridan olma, nok, anor va uzum yog‘ilyapti. Qo‘lingizda bitta savat bor. Uni barmoq bilan suring va mevalarni ushlang.
+Qoida bitta: meva yerga tegmasin.
 
-Faqat ehtiyot bo‘ling: orasida tosh, ari va bomba ham bor.
+Barmog‘ingiz bilan savatni surasiz. Olma keldi, ushladingiz. Nok keldi, ushladingiz. Keyin osmondan bomba tushadi, endi esa qochasiz.
 
-🧺 120 ta daraja
-🌱 Sehrli bog‘: urug‘ ekasiz, hosil terasiz
-👫 Bitta telefonda ikki kishi o‘ynaydigan rejim
+Birinchi darajada bu juda oson tuyuladi. Oldinda yana 119 ta daraja bor 😏
 
-Ota-onalarga: o‘yindagi xaridlar faqat kattalar tekshiruvidan keyin ochiladi.
+🌱 Charchasangiz, sehrli bog‘ga kiring: urug‘ eking, hosil tering.
+👫 Yoningizda do‘stingiz bo‘lsa, bitta telefonda ikkalangiz o‘ynang.
 
-**Quvnoq savatcha** Google Play’da bepul:
+**Quvnoq savatcha**, Google Play’da bepul:
 https://play.google.com/store/apps/details?id=uz.quvnoq.savatcha
 ```
 
@@ -84,39 +83,33 @@ https://play.google.com/store/apps/details?id=uz.quvnoq.savatcha
 ![Quvnoq savatcha: bosslar](savatcha-2.png)
 
 ```
-**U 120-darajada kutyapti** 🦖
+**Tishlarini sanab o‘tirmang. Qoching.** 🦖
 
-Tanishing: Tirannozavr qirol, o‘yindagi oxirgi boss.
+Bu Tirannozavr qirol. U 120-darajada o‘tiribdi va sizni kutyapti.
 
-Har 5-darajada yo‘lingizni bittasi to‘sadi, hammasi bo‘lib 24 ta. Ari qiroli, kapkeyk, jahldor kokos, marmelad ayiq, pingvin qirol…
+Unga yetguncha yana 23 ta boss bor: ari qiroli, kapkeyk, jahldor kokos, marmelad ayiq, pingvin qirol… Ular har 5-darajada yo‘lingizni to‘sadi.
 
-💡 **Maslahat:** boss bilan jangda oltin olmani kuzating. Uni ushlasangiz, bossga zarba tegadi. Qolgan mevalar ochko beradi, lekin bossni oltin olma yengadi.
+💡 **Yengish siri:** ||oltin olmani ushlang. Bossga faqat o‘sha zarba beradi, qolgan mevalar ochko uchun.||
 
-Siz nechanchi bossgacha yetib bordingiz?
+Siz nechanchi bossda to‘xtab qoldingiz? Izohda yozing 👇
 
 https://play.google.com/store/apps/details?id=uz.quvnoq.savatcha
 ```
 
-## 6. Quvnoq savatcha: savatlar
+## 6. Quvnoq savatcha: o‘z savatingiz
 
-![Quvnoq savatcha: savatlar](savatcha-3.png)
+![Quvnoq savatcha: o‘z savatingiz](savatcha-3.png)
 
 ```
-**Siz qaysi birisiz?** 🧺
+**O‘yinda 30 dan ortiq savat bor. Eng zo‘rini hali hech kim ko‘rmagan.** ✏️
 
-1. Mushukcha — yumshoq, lekin tirnog‘i bor
-2. Qaroqchi — hamma xazinani o‘zi topadi
-3. Kosmonavt — xayoli doim osmonda
-4. Sehrgar — hammasi o‘zidan o‘zi bo‘ladi, deydi
-5. DJ — quloqchinini yechmaydi
-6. Oshpaz — avval ovqat, keyin gap
-7. Quyoncha — bir joyda o‘tira olmaydi
-8. Qahramon — yordamga birinchi yetib keladi
-9. Bo‘sh joy — o‘zingizniki
+Chunki uni siz chizasiz.
 
-To‘qqizinchisi hazil emas: o‘yinda savatni o‘zingiz chizasiz va o‘sha savat bilan o‘ynaysiz 🎨
+Mushukcha, qaroqchi, kosmonavt va sehrgar savatlar tayyor turibdi. Lekin o‘yin ichida bo‘sh varaq ham bor: barmog‘ingiz bilan o‘z savatingizni chizasiz va o‘sha savat bilan meva terasiz.
 
-Postni do‘stingizga yuboring va so‘rang: u nechanchi?
+Qiyshiq chiqsa ham mayli. Olma baribir tushaveradi 🍎
+
+**Bugungi vazifa:** savatingizni chizing, skrinshot oling va do‘stingizga yuboring. Topsin-chi, bu nima ekan.
 
 https://play.google.com/store/apps/details?id=uz.quvnoq.savatcha
 ```
